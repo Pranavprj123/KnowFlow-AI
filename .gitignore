@@ -1,0 +1,19 @@
+# Python / Django
+venv/
+.venv/
+__pycache__/
+*.pyc
+db.sqlite3
+backend/media/
+
+# Secrets (kabhi push nahi karna)
+.env
+*.env
+
+# Node / React
+node_modules/
+dist/
+
+# Editor / OS
+.vscode/
+.DS_Store
